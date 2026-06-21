@@ -1,0 +1,54 @@
+{
+  "updated_at": "2026-06-22",
+  "archived_previous_registry": "https://github.com/Validator-POSTHUMAN/SubDAOs",
+  "repositories": {
+    "new_phmn_migration": "https://github.com/Validator-POSTHUMAN/new-phmn",
+    "dao_structure": "https://github.com/Validator-POSTHUMAN/new-dao-structure"
+  },
+  "token": {
+    "name": "POSTHUMAN",
+    "symbol": "PHMN",
+    "chain_name": "cosmoshub",
+    "chain_id": "cosmoshub-4",
+    "type_asset": "sdk.coin",
+    "denom": "factory/cosmos146s5j3t7gh2g37ywm47dp8avhesu2htvjjaxq7z55e7xj0rq0k8q5qnjjy/PHMN",
+    "display": "phmn",
+    "exponent": 6,
+    "tokenfactory_creator_admin": "cosmos146s5j3t7gh2g37ywm47dp8avhesu2htvjjaxq7z55e7xj0rq0k8q5qnjjy"
+  },
+  "daos": [
+    {
+      "name": "POSTHUMAN DAS",
+      "type": "main_das",
+      "chain_id": "cosmoshub-4",
+      "address": "cosmos1lj6knrgumqr5a9jxmkqeag476gmzgn24mv0w3548tyw6a5ryr7ms6xl599",
+      "daodao_url": "https://daodao.zone/dao/cosmos1lj6knrgumqr5a9jxmkqeag476gmzgn24mv0w3548tyw6a5ryr7ms6xl599",
+      "role": "Main POSTHUMAN DAS governance space managed by the new PHMN token.",
+      "governance_token": "factory/cosmos146s5j3t7gh2g37ywm47dp8avhesu2htvjjaxq7z55e7xj0rq0k8q5qnjjy/PHMN"
+    },
+    {
+      "name": "Strategic Treasury SubDAO",
+      "type": "subdao",
+      "chain_id": "cosmoshub-4",
+      "address": "cosmos146s5j3t7gh2g37ywm47dp8avhesu2htvjjaxq7z55e7xj0rq0k8q5qnjjy",
+      "daodao_url": "https://daodao.zone/dao/cosmos146s5j3t7gh2g37ywm47dp8avhesu2htvjjaxq7z55e7xj0rq0k8q5qnjjy",
+      "role": "Strategic treasury and new PHMN release authority for migration and future stakedrops.",
+      "governance_rule": "5 members; 3 of 5 votes required for a proposal to pass.",
+      "tokenfactory_creator_admin_for": "factory/cosmos146s5j3t7gh2g37ywm47dp8avhesu2htvjjaxq7z55e7xj0rq0k8q5qnjjy/PHMN"
+    },
+    {
+      "name": "Liquidity SubDAO",
+      "type": "subdao",
+      "chain_id": "cosmoshub-4",
+      "address": "cosmos1pu90e2gm2kq9lvheqzrh0tl9dw5aqg6v5gr9jug2eqdel0vzuxkqvg72nn",
+      "daodao_url": "https://daodao.zone/dao/cosmos1pu90e2gm2kq9lvheqzrh0tl9dw5aqg6v5gr9jug2eqdel0vzuxkqvg72nn",
+      "role": "Liquidity management for new PHMN after the migration and DAS lock window."
+    }
+  ],
+  "migration_flow": [
+    "New PHMN is held in the Strategic Treasury SubDAO.",
+    "On 2026-06-22, new PHMN is distributed to holders of old PHMN according to the snapshot and rules in https://github.com/Validator-POSTHUMAN/new-phmn.",
+    "After distribution, a one-week lock window opens for holders to lock new PHMN in the new POSTHUMAN DAS.",
+    "After the weekly lock window closes, liquidity with the new PHMN is added to liquidity pools."
+  ]
+}
