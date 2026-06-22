@@ -66,10 +66,11 @@ The new PHMN token was created on Cosmos Hub through TokenFactory.
 
 ## Related Repositories
 
+- Official PHMN migration statement:
+  ./docs/official-phmn-migration-statement.md
 - New PHMN migration data:
   https://github.com/Validator-POSTHUMAN/new-phmn
 - Archived previous SubDAO registry:
   https://github.com/Validator-POSTHUMAN/SubDAOs
 - POSTHUMAN website:
   https://www.posthuman.digital/
-
