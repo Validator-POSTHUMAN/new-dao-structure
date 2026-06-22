@@ -52,6 +52,8 @@ The new PHMN token was created on Cosmos Hub through TokenFactory.
 - Exponent: `6`
 - TokenFactory creator/admin:
   `cosmos146s5j3t7gh2g37ywm47dp8avhesu2htvjjaxq7z55e7xj0rq0k8q5qnjjy`
+- Logo:
+  [assets/phmn-new-logo-big.png](assets/phmn-new-logo-big.png)
 
 ## Migration Flow
 
