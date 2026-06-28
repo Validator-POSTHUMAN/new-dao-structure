@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-06-22",
+  "updated_at": "2026-06-28",
   "archived_previous_registry": "https://github.com/Validator-POSTHUMAN/SubDAOs",
   "repositories": {
     "new_phmn_migration": "https://github.com/Validator-POSTHUMAN/new-phmn",
-    "dao_structure": "https://github.com/Validator-POSTHUMAN/new-dao-structure"
+    "dao_structure": "https://github.com/Validator-POSTHUMAN/new-dao-structure",
+    "new_resp_migration": "https://github.com/Validator-POSTHUMAN/new-resp"
   },
   "token": {
     "name": "POSTHUMAN",
@@ -43,12 +44,35 @@
       "address": "cosmos1pu90e2gm2kq9lvheqzrh0tl9dw5aqg6v5gr9jug2eqdel0vzuxkqvg72nn",
       "daodao_url": "https://daodao.zone/dao/cosmos1pu90e2gm2kq9lvheqzrh0tl9dw5aqg6v5gr9jug2eqdel0vzuxkqvg72nn",
       "role": "Liquidity management for new PHMN after the migration and DAS lock window."
+    },
+    {
+      "name": "Reputation SubDAO",
+      "type": "subdao",
+      "chain_id": "cosmoshub-4",
+      "address": "cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr",
+      "daodao_url": "https://daodao.zone/dao/cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr",
+      "role": "Reputation treasury and RESP TokenFactory authority for the RESP migration.",
+      "tokenfactory_creator_admin_for": "factory/cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr/RESP",
+      "migration_repository": "https://github.com/Validator-POSTHUMAN/new-resp"
     }
   ],
   "migration_flow": [
     "New PHMN is held in the Strategic Treasury SubDAO.",
     "On 2026-06-22, new PHMN is distributed to holders of old PHMN according to the snapshot and rules in https://github.com/Validator-POSTHUMAN/new-phmn.",
     "After distribution, a one-week lock window opens for holders to lock new PHMN in the new POSTHUMAN DAS.",
-    "After the weekly lock window closes, liquidity with the new PHMN is added to liquidity pools."
-  ]
+    "After the weekly lock window closes, liquidity with the new PHMN is added to liquidity pools.",
+    "RESP migration data is published in https://github.com/Validator-POSTHUMAN/new-resp; old Reputation SubDAO and incident/Olim-linked RESP are routed to the new Reputation SubDAO treasury."
+  ],
+  "resp_token": {
+    "name": "POSTHUMAN Reputation",
+    "symbol": "RESP",
+    "chain_name": "cosmoshub",
+    "chain_id": "cosmoshub-4",
+    "type_asset": "sdk.coin",
+    "denom": "factory/cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr/RESP",
+    "display": "resp",
+    "exponent": 6,
+    "tokenfactory_creator_admin": "cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr",
+    "migration_repository": "https://github.com/Validator-POSTHUMAN/new-resp"
+  }
 }

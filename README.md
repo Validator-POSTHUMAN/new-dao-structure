@@ -38,6 +38,17 @@ The previous SubDAO registry is archived here:
 - Liquidity timing: liquidity is added after the weekly new-PHMN DAS lock window
   closes.
 
+### Reputation SubDAO
+
+- DAO DAO page:
+  https://daodao.zone/dao/cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr
+- Role: reputation treasury and RESP TokenFactory authority for the RESP
+  migration.
+- RESP denom:
+  `factory/cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr/RESP`
+- RESP migration data:
+  https://github.com/Validator-POSTHUMAN/new-resp
+
 ## New PHMN
 
 The new PHMN token was created on Cosmos Hub through TokenFactory.
@@ -57,6 +68,24 @@ The new PHMN token was created on Cosmos Hub through TokenFactory.
 - Logo SVG:
   [assets/phmn.svg](assets/phmn.svg)
 
+## New RESP
+
+The new RESP token is planned on Cosmos Hub through TokenFactory under the new
+Reputation SubDAO.
+
+- Chain: Cosmos Hub
+- Chain ID: `cosmoshub-4`
+- Type: TokenFactory SDK coin
+- Planned denom:
+  `factory/cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr/RESP`
+- Display denom: `resp`
+- Symbol: `RESP`
+- Exponent: `6`
+- TokenFactory creator/admin:
+  `cosmos1nxxz937qd6zqxllwplydy6hts97c4amaqj8jxa57nsme3dmckk4s3mqujr`
+- Migration repository:
+  https://github.com/Validator-POSTHUMAN/new-resp
+
 ## Migration Flow
 
 1. New PHMN is held in the Strategic Treasury SubDAO.
@@ -67,6 +96,10 @@ The new PHMN token was created on Cosmos Hub through TokenFactory.
    the new POSTHUMAN DAS.
 4. After the weekly lock window closes, liquidity with the new PHMN is added to
    liquidity pools.
+5. RESP migration data is published in
+   https://github.com/Validator-POSTHUMAN/new-resp. Old Reputation SubDAO RESP
+   and incident/Olim-linked RESP are routed to the new Reputation SubDAO
+   treasury.
 
 ## Related Repositories
 
@@ -74,6 +107,8 @@ The new PHMN token was created on Cosmos Hub through TokenFactory.
   ./docs/official-phmn-migration-statement.md
 - New PHMN migration data:
   https://github.com/Validator-POSTHUMAN/new-phmn
+- New RESP migration data:
+  https://github.com/Validator-POSTHUMAN/new-resp
 - Archived previous SubDAO registry:
   https://github.com/Validator-POSTHUMAN/SubDAOs
 - POSTHUMAN website:
